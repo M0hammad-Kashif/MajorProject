@@ -30,9 +30,16 @@ Dataset 2a is not implemented.
 
 The following thesis figures illustrate the contrastive-learning concepts:
 
-![Two independently augmented views are encoded into representations and trained to agree](assets/contrastive_augmentation.png)
-
-![Thesis self-supervised training workflow](assets/ssl_sl.png)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/contrastive_augmentation.png" alt="Two independently augmented views are encoded into representations and trained to agree" height="450">
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/ssl_sl.png" alt="Thesis self-supervised training workflow" height="450">
+    </td>
+  </tr>
+</table>
 
 The second figure includes an EMA teacher/student workflow. The current code
 does **not** implement EMA; it uses two independently augmented EEG views,
